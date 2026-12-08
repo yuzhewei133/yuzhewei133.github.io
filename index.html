@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yuzhe Wei — Networking &amp; Distributed Systems</title>
+  <meta name="description" content="Personal site of Yuzhe Wei, CS student at Academy of Artificial Intelligence and Advanced Technology, XJTLU. Video streaming over TCP/UDP, MapReduce and Spark MLlib work.">
+  <meta name="author" content="Yuzhe Wei">
+  <meta property="og:title" content="Yuzhe Wei — Networking &amp; Distributed Systems">
+  <meta property="og:description" content="Socket programming, MapReduce internals and Spark ML pipelines.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ---------------------------------------------------------------- nav -->
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#top">
+        <img src="assets/img/favicon.svg" alt="" width="28" height="28">
+        <span>yuzhe<span class="accent">.</span>wei</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a class="btn btn-ghost" href="https://github.com/yuzhewei133" target="_blank" rel="noopener">GitHub ↗</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ------------------------------------------------------------ hero -->
+    <section class="hero">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">CSI205TC · Networking &amp; Distributed Computing</p>
+          <h1>Building systems that<br><span class="gradient">move bytes on time.</span></h1>
+          <p class="lede">
+            I am a Computer Science student at Academy of Artificial Intelligence and Advanced Technology, XJTLU.
+            I like the layer where protocols, schedulers and data meet: socket-level
+            video streaming, the shuffle phase of MapReduce, and machine-learning
+            pipelines that have to run on a cluster.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See the projects</a>
+            <a class="btn btn-ghost" href="#contact">Get in touch</a>
+          </div>
+          <dl class="hero-stats">
+            <div><dt>Transport</dt><dd>TCP / UDP</dd></div>
+            <div><dt>Compute</dt><dd>Hadoop / Spark</dd></div>
+            <div><dt>Learning</dt><dd>Spark MLlib</dd></div>
+          </dl>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <img src="assets/img/avatar.svg" alt="" width="320" height="320">
+        </div>
+      </div>
+    </section>
+
+    <!-- ----------------------------------------------------------- about -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="idx">01</span> About</h2>
+        <div class="grid-2">
+          <div class="reveal">
+            <p>
+              My interest is in <strong>distributed systems that have to behave well
+              under pressure</strong>: what happens to a video frame when a datagram is
+              lost, how a word count job is split across mappers and reducers, and how
+              much of a model's accuracy survives when the data no longer fits in memory.
+            </p>
+            <p>
+              Most of my work starts from a measurement: I write the code, instrument it,
+              and then compare what the theory promised with what the logs show. That is
+              the habit this portfolio is meant to show.
+            </p>
+            <ul class="facts">
+              <li><span>Based in</span> Taicang, Jiangsu, China</li>
+              <li><span>Studying</span> BSc Computer Science, XJTLU</li>
+              <li><span>Focus</span> Networks, distributed computing, applied ML</li>
+            </ul>
+          </div>
+          <div class="panel reveal">
+            <h3>What I work with</h3>
+            <div class="chips">
+              <span class="chip">Python</span><span class="chip">Java</span>
+              <span class="chip">C</span><span class="chip">SQL</span>
+              <span class="chip">PySpark</span><span class="chip">Hadoop</span>
+              <span class="chip">pandas</span><span class="chip">scikit-learn</span>
+              <span class="chip">Linux</span><span class="chip">Wireshark</span>
+              <span class="chip">Git</span><span class="chip">HTML / CSS / JS</span>
+            </div>
+            <h3 style="margin-top:1.6rem">Currently</h3>
+            <p class="muted">Measure-first performance work on streaming and batch pipelines.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------------------------------------------------------- skills -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2 class="section-title"><span class="idx">02</span> Skills</h2>
+        <div class="skill-grid">
+          <article class="card reveal">
+            <h3>Networks &amp; protocols</h3>
+            <p>Socket programming, TCP flow and congestion control, UDP/RTP-style media
+               transport, framing, jitter and play-out buffers, packet capture with
+               Wireshark/tshark.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Distributed data processing</h3>
+            <p>MapReduce programming model, shuffle and partitioning, Hadoop Streaming,
+               Spark RDD and DataFrame APIs, execution plans, local vs cluster mode.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Machine learning</h3>
+            <p>Feature pipelines (StringIndexer, OneHotEncoder, VectorAssembler),
+               classification and ensembles, cross-validation, ROC/AUC, calibration,
+               Spark MLlib vs scikit-learn trade-offs.</p>
+          </article>
+          <article class="card reveal">
+            <h3>Engineering practice</h3>
+            <p>Measured experiments with reproducible scripts, unit tests, profiling,
+               documentation, and version control.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- -------------------------------------------------------- projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="idx">03</span> Projects</h2>
+        <div class="project-grid">
+
+          <article class="card project reveal">
+            <header>
+              <span class="tag">Python · sockets</span>
+              <h3>Video streaming over TCP and UDP</h3>
+            </header>
+            <p>A frame-fragmented MJPEG streamer with identical application framing on both
+               transports, a user-space network emulator (delay, jitter, loss, token-bucket
+               bottleneck) and an instrumented client that models a play-out buffer.</p>
+            <ul class="bullets">
+              <li>TCP: zero frame loss, perfect file integrity, latency grows under backpressure.</li>
+              <li>UDP: 100 % of datagrams at low load, one lost datagram destroys a whole frame.</li>
+              <li>Metrics: one-way delay, RFC 3550 jitter, frame delivery ratio, goodput.</li>
+            </ul>
+            <footer>
+              <a href="#streaming">Read the numbers ↓</a>
+            </footer>
+          </article>
+
+          <article class="card project reveal">
+            <header>
+              <span class="tag">Python</span>
+              <h3>MapReduce from scratch</h3>
+            </header>
+            <p>A minimal MapReduce runtime: map, shuffle/partition, sort and reduce over
+               plain text, with a deterministic single-process reference implementation to
+               keep the parallel execution honest.</p>
+            <ul class="bullets">
+              <li>Explicit shuffle with configurable partitioners and combiners.</li>
+              <li>Verified against the sequential baseline on every input file.</li>
+            </ul>
+          </article>
+
+          <article class="card project reveal">
+            <header>
+              <span class="tag">Hadoop · Spark</span>
+              <h3>Word count, three ways</h3>
+            </header>
+            <p>The same corpus counted with Hadoop MapReduce (Java and Streaming) and with
+               Spark (RDD and DataFrame), then compared on wall-clock time, code size,
+               shuffle volume and fault-tolerance behaviour.</p>
+            <ul class="bullets">
+              <li>Identical results across all four implementations.</li>
+              <li>Timing breakdown per phase and scaling with input size.</li>
+            </ul>
+          </article>
+
+          <article class="card project reveal">
+            <header>
+              <span class="tag">Spark MLlib</span>
+              <h3>Income prediction at scale</h3>
+            </header>
+            <p>An end-to-end MLlib pipeline on the UCI Adult census data: leakage-safe
+               preprocessing, categorical encoding, cross-validated model selection,
+               ROC/PR analysis and error inspection.</p>
+            <ul class="bullets">
+              <li>Pipeline kept in a Spark Pipeline so transforms fit inside the CV loop.</li>
+              <li>Compared against a scikit-learn baseline on the same split.</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------- highlight -->
+    <section id="streaming" class="section alt">
+      <div class="container">
+        <h2 class="section-title"><span class="idx">04</span> Streaming, in numbers</h2>
+        <p class="section-lede">Measured on a 10-second, 960×540, 25 fps clip (250 JPEG frames,
+           6.59 MB) streamed over loopback and through a shaped link.</p>
+        <div class="metrics">
+          <div class="metric reveal"><strong>100 %</strong><span>frames delivered by TCP, byte-identical</span></div>
+          <div class="metric reveal"><strong>5.4 Mbit/s</strong><span>goodput of the unshaped stream</span></div>
+          <div class="metric reveal"><strong>&lt; 1 ms</strong><span>p95 one-way delay on loopback</span></div>
+          <div class="metric reveal"><strong>1 pk</strong><span>loss is enough to kill an MJPEG frame</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ------------------------------------------------------- education -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title"><span class="idx">05</span> Education</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <time>2024 — present</time>
+            <h3>BSc Computer Science — Academy of Artificial Intelligence and Advanced Technology, XJTLU</h3>
+            <p>Core modules in networking, distributed computing, databases and artificial
+               intelligence. Coursework focused on measurable systems behaviour rather than
+               toy demos.</p>
+          </li>
+          <li class="reveal">
+            <time>2025 — present</time>
+            <h3>Self-directed: distributed data systems</h3>
+            <p>Reading and re-implementing the parts of Hadoop and Spark that explain their
+               performance: the shuffle, the scheduler, and the serialisation boundary
+               between the JVM and Python.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- --------------------------------------------------------- contact -->
+    <section id="contact" class="section alt">
+      <div class="container contact-inner">
+        <div>
+          <h2 class="section-title"><span class="idx">06</span> Contact</h2>
+          <p class="section-lede">The fastest way to reach me is GitHub. I am happy to talk
+             about transport protocols, shuffle design, or why a job that fits in RAM should
+             not be run on a cluster.</p>
+        </div>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="https://github.com/yuzhewei133" target="_blank" rel="noopener">github.com/yuzhewei133</a>
+          <a class="btn btn-ghost" href="mailto:yuzhe.wei@example.com">Email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Yuzhe Wei · Built with hand-written HTML, CSS and JavaScript.</p>
+      <p class="muted">Hosted on GitHub Pages · <a href="#top">Back to top ↑</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
